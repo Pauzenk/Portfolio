@@ -178,6 +178,7 @@ button:active{transform:scale(.96)}
 .cab-info h3{font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:clamp(30px,3.4vw,46px);line-height:.95;margin:0}
 .cab-meta{font-size:11.5px;color:var(--mute)}
 .cab-meta i{font-style:normal;color:var(--ink)}
+.cab-status{color:var(--accent);font-weight:500}
 .cab-desc{margin:0;font-family:var(--body);font-size:15px;color:var(--ink2)}
 .cab-open{margin-top:auto;align-self:flex-start;font-size:11px;text-transform:uppercase;letter-spacing:.12em;padding:9px 14px;border:var(--line) solid var(--ink);border-radius:999px;transition:background-color .2s,color .2s}
 .cab-open:hover{background:var(--ink);color:var(--paper)!important}
@@ -821,6 +822,7 @@ WHERE THE
           <li><a href="#o07" style="display:grid;grid-template-columns:28px 1fr;gap:8px;padding:6px 0;border-bottom:1px solid var(--ruleSoft);color:var(--mute)"><b style="font-weight:500;color:var(--dt)">07</b>When new documents arrive</a></li>
           <li><a href="#o08" style="display:grid;grid-template-columns:28px 1fr;gap:8px;padding:6px 0;border-bottom:1px solid var(--ruleSoft);color:var(--mute)"><b style="font-weight:500;color:var(--dt)">08</b>One framework for the next leads</a></li>
           <li><a href="#o09" style="display:grid;grid-template-columns:28px 1fr;gap:8px;padding:6px 0;border-bottom:1px solid var(--ruleSoft);color:var(--mute)"><b style="font-weight:500;color:var(--dt)">09</b>What I got wrong, and what I'd do differently</a></li>
+          <li><a href="#o10" style="display:grid;grid-template-columns:28px 1fr;gap:8px;padding:6px 0;border-bottom:1px solid var(--ruleSoft);color:var(--mute)"><b style="font-weight:500;color:var(--dt)">10</b>Metrics to measure</a></li>
         </ol>
       </div>
       </div></details>
@@ -1044,6 +1046,34 @@ WHERE THE
         </div>
       </section>
 
+      <section id="o10" style="display:flex;flex-wrap:wrap;gap:var(--gutter);padding:28px 0 40px;border-top:1px solid var(--rule)">
+        <div style="flex:0 0 140px">
+          <span style="font-family:var(--disp);font-weight:700;font-size:64px;line-height:.9;color:var(--dt)">10</span>
+          <span style="display:block;margin-top:8px;font-family:var(--mono2);font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--mute);max-width:14ch">Metrics to measure</span>
+        </div>
+        <div style="flex:1 1 340px;min-width:0;display:flex;flex-direction:column;gap:14px">
+          <p style="margin:0;border-left:2px solid var(--dt);background:var(--dtPale);color:var(--dtInk);padding:12px 14px;font-family:var(--mono2);font-size:12px;line-height:1.6;max-width:58ch">Proposed, not measured: no metrics were collected for this project. These are the criteria I would use to judge whether the experience works.</p>
+          <span style="font-family:var(--mono2);font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--mute)">Task efficiency</span>
+          <dl style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px var(--gutter);margin:0">
+            <div style="border-top:1px solid var(--ruleSoft);padding-top:10px"><dt style="font-weight:500;color:var(--ink);margin:0 0 4px">Task completion rate</dt><dd style="margin:0;color:var(--ink2);font-size:14px;line-height:1.5">Share of analysts who complete the main workflow: review the findings, decide, publish.</dd></div>
+            <div style="border-top:1px solid var(--ruleSoft);padding-top:10px"><dt style="font-weight:500;color:var(--ink);margin:0 0 4px">Time on task</dt><dd style="margin:0;color:var(--ink2);font-size:14px;line-height:1.5">Time needed for each key step: read a finding, check its source, decide.</dd></div>
+            <div style="border-top:1px solid var(--ruleSoft);padding-top:10px"><dt style="font-weight:500;color:var(--ink);margin:0 0 4px">Flow completion rate</dt><dd style="margin:0;color:var(--ink2);font-size:14px;line-height:1.5">Share of analysts who finish the whole workflow without abandoning it.</dd></div>
+          </dl>
+          <span style="display:block;margin-top:14px;font-family:var(--mono2);font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--mute)">Decision quality</span>
+          <dl style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px var(--gutter);margin:0">
+            <div style="border-top:1px solid var(--ruleSoft);padding-top:10px"><dt style="font-weight:500;color:var(--ink);margin:0 0 4px">Decision accuracy</dt><dd style="margin:0;color:var(--ink2);font-size:14px;line-height:1.5">Share of decisions that are correct given the information available.</dd></div>
+            <div style="border-top:1px solid var(--ruleSoft);padding-top:10px"><dt style="font-weight:500;color:var(--ink);margin:0 0 4px">Rework rate</dt><dd style="margin:0;color:var(--ink2);font-size:14px;line-height:1.5">How often a decision or action has to be corrected later.</dd></div>
+            <div style="border-top:1px solid var(--ruleSoft);padding-top:10px"><dt style="font-weight:500;color:var(--ink);margin:0 0 4px">Review-to-approval rate</dt><dd style="margin:0;color:var(--ink2);font-size:14px;line-height:1.5">Share of proposed findings approved after review.</dd></div>
+          </dl>
+          <span style="display:block;margin-top:14px;font-family:var(--mono2);font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--mute)">Usability</span>
+          <dl style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px var(--gutter);margin:0">
+            <div style="border-top:1px solid var(--ruleSoft);padding-top:10px"><dt style="font-weight:500;color:var(--ink);margin:0 0 4px">User error rate</dt><dd style="margin:0;color:var(--ink2);font-size:14px;line-height:1.5">How often errors happen during key interactions.</dd></div>
+            <div style="border-top:1px solid var(--ruleSoft);padding-top:10px"><dt style="font-weight:500;color:var(--ink);margin:0 0 4px">Time to first successful action</dt><dd style="margin:0;color:var(--ink2);font-size:14px;line-height:1.5">How quickly a new user understands the interface and completes a first action.</dd></div>
+            <div style="border-top:1px solid var(--ruleSoft);padding-top:10px"><dt style="font-weight:500;color:var(--ink);margin:0 0 4px">User confidence</dt><dd style="margin:0;color:var(--ink2);font-size:14px;line-height:1.5">How confident analysts feel when they make a decision.</dd></div>
+          </dl>
+        </div>
+      </section>
+
       <a href="#/jarvis" style="display:flex;flex-wrap:wrap;align-items:center;gap:16px var(--gutter);padding:30px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--ink);text-decoration:none;color:var(--ink)" class="hov-pale">
         <span style="flex:0 0 140px;font-family:var(--disp);font-weight:700;font-size:64px;line-height:.9;color:var(--dt)">→</span>
         <span style="flex:1 1 340px;min-width:0;display:flex;flex-direction:column;gap:6px">
@@ -1104,6 +1134,7 @@ WHERE THE
           <li><a href="#j04" style="display:grid;grid-template-columns:28px 1fr;gap:8px;padding:6px 0;border-bottom:1px solid var(--ruleSoft);color:var(--mute)"><b style="font-weight:500;color:var(--dt)">04</b>Autonomy that only a human can raise</a></li>
           <li><a href="#j05" style="display:grid;grid-template-columns:28px 1fr;gap:8px;padding:6px 0;border-bottom:1px solid var(--ruleSoft);color:var(--mute)"><b style="font-weight:500;color:var(--dt)">05</b>When a step fails</a></li>
           <li><a href="#j06" style="display:grid;grid-template-columns:28px 1fr;gap:8px;padding:6px 0;border-bottom:1px solid var(--ruleSoft);color:var(--mute)"><b style="font-weight:500;color:var(--dt)">06</b>What I'd do differently</a></li>
+          <li><a href="#j07" style="display:grid;grid-template-columns:28px 1fr;gap:8px;padding:6px 0;border-bottom:1px solid var(--ruleSoft);color:var(--mute)"><b style="font-weight:500;color:var(--dt)">07</b>Metrics to measure</a></li>
         </ol>
       </div>
       </div></details>
@@ -1216,6 +1247,26 @@ WHERE THE
         </div>
         <div style="flex:1 1 340px;min-width:0;display:flex;flex-direction:column;gap:14px">
           <p style="margin:0;border-left:2px solid var(--dt);background:var(--dtPale);color:var(--dtInk);padding:12px 14px;font-family:var(--mono2);font-size:12px;line-height:1.6;max-width:58ch">I designed screens before I understood which states actually matter. The confirmation card looks convincing because all three checks pass. The interesting state is two out of three: something did not match, and the accountant has to decide anyway. Next time I would start from the states where the system is unsure, not from the happy path.</p>
+        </div>
+      </section>
+
+      <section id="j07" style="display:flex;flex-wrap:wrap;gap:var(--gutter);padding:28px 0 40px;border-top:1px solid var(--rule)">
+        <div style="flex:0 0 140px">
+          <span style="font-family:var(--disp);font-weight:700;font-size:64px;line-height:.9;color:var(--dt)">07</span>
+          <span style="display:block;margin-top:8px;font-family:var(--mono2);font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--mute);max-width:14ch">Metrics to measure</span>
+        </div>
+        <div style="flex:1 1 340px;min-width:0;display:flex;flex-direction:column;gap:14px">
+          <p style="margin:0;border-left:2px solid var(--dt);background:var(--dtPale);color:var(--dtInk);padding:12px 14px;font-family:var(--mono2);font-size:12px;line-height:1.6;max-width:58ch">Proposed, not measured: no metrics were collected for this project. These are the KPIs that would show whether the interface solves the operator's problems.</p>
+          <dl style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px var(--gutter);margin:0">
+            <div style="border-top:1px solid var(--ruleSoft);padding-top:10px"><dt style="font-weight:500;color:var(--ink);margin:0 0 4px">Task completion rate</dt><dd style="margin:0;color:var(--ink2);font-size:14px;line-height:1.5">Share of tasks the agent and operator finish end to end without falling back to doing them by hand.</dd></div>
+            <div style="border-top:1px solid var(--ruleSoft);padding-top:10px"><dt style="font-weight:500;color:var(--ink);margin:0 0 4px">Time on task</dt><dd style="margin:0;color:var(--ink2);font-size:14px;line-height:1.5">Time from asking for a task to a confirmed result, compared with doing it manually.</dd></div>
+            <div style="border-top:1px solid var(--ruleSoft);padding-top:10px"><dt style="font-weight:500;color:var(--ink);margin:0 0 4px">User error rate</dt><dd style="margin:0;color:var(--ink2);font-size:14px;line-height:1.5">How often the operator confirms the wrong step, stops a correct run or misreads the agent's state.</dd></div>
+            <div style="border-top:1px solid var(--ruleSoft);padding-top:10px"><dt style="font-weight:500;color:var(--ink);margin:0 0 4px">Feature adoption rate</dt><dd style="margin:0;color:var(--ink2);font-size:14px;line-height:1.5">Share of operators who use scheduled tasks, autonomy levels and rollback, not only one-off runs.</dd></div>
+            <div style="border-top:1px solid var(--ruleSoft);padding-top:10px"><dt style="font-weight:500;color:var(--ink);margin:0 0 4px">Repeat usage / retention</dt><dd style="margin:0;color:var(--ink2);font-size:14px;line-height:1.5">Share of operators who come back and run tasks again week after week.</dd></div>
+            <div style="border-top:1px solid var(--ruleSoft);padding-top:10px"><dt style="font-weight:500;color:var(--ink);margin:0 0 4px">Output quality and accuracy</dt><dd style="margin:0;color:var(--ink2);font-size:14px;line-height:1.5">Share of agent results (documents, reports, postings) that match what a human would have produced, with no correction needed.</dd></div>
+            <div style="border-top:1px solid var(--ruleSoft);padding-top:10px"><dt style="font-weight:500;color:var(--ink);margin:0 0 4px">User satisfaction</dt><dd style="margin:0;color:var(--ink2);font-size:14px;line-height:1.5">How operators rate trust and clarity after a run, especially after a failure and rollback.</dd></div>
+            <div style="border-top:1px solid var(--ruleSoft);padding-top:10px"><dt style="font-weight:500;color:var(--ink);margin:0 0 4px">Reduction in manual work</dt><dd style="margin:0;color:var(--ink2);font-size:14px;line-height:1.5">Hours of repetitive ERP work handed over to the agent per operator.</dd></div>
+          </dl>
         </div>
       </section>
 
@@ -3087,8 +3138,15 @@ DESIGNER SINCE.<span style="color: var(--accent); font-size: clamp(44px, 7.4vw, 
   // the card's Live/Prototype link moves to the top row of the folder, so drop it (and its separator) from the meta line
   function metaWithoutLink(meta){
     var c = meta.cloneNode(true), x = c.querySelector('.card-ext');
+    if (!x) x = c.querySelector('i');
     if (x) x.remove();
     return c.innerHTML.replace(/(\s|&nbsp;)*·(\s|&nbsp;)*$/, '');
+  }
+  // top-right of a folder: the card's Live/Prototype link, or else its status (e.g. Shipped) as a plain label in the same blue
+  function cabTopRight(meta){
+    if (!meta) return '';
+    var x = meta.querySelector('.card-ext'); if (x) return x.outerHTML;
+    var st = meta.querySelector('i'); return st ? '<span class="cab-status">' + st.textContent.trim() + '</span>' : '';
   }
   function buildCabinet(grid){
     var cards = Array.prototype.slice.call(grid.querySelectorAll(':scope > a.hov-border')).slice(0, 4);
@@ -3100,7 +3158,7 @@ DESIGNER SINCE.<span style="color: var(--accent); font-size: clamp(44px, 7.4vw, 
         kind: label ? label.textContent.replace(/^\s*\d+\s*\/\s*/, '').trim() : '',
         media: img,
         imgBg: img ? img.parentElement.style.background : '',
-        meta: meta ? metaWithoutLink(meta) : '', ext: meta && meta.querySelector('.card-ext') ? meta.querySelector('.card-ext').outerHTML : '',
+        meta: meta ? metaWithoutLink(meta) : '', ext: cabTopRight(meta),
         desc: desc ? desc.textContent.trim() : '',
         no: ('00' + (i + 1)).slice(-3) };
     });
