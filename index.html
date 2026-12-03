@@ -35,6 +35,7 @@ ol > li:has(> a):hover{background:var(--invBg);--ink:var(--invFg);--mute:color-m
 #p-fieldnote{--accent:#755093} :root[data-theme=dark] #p-fieldnote{--accent:#C0A3DB} [data-theme=dark] [style*="color:#755093"]{color:#C0A3DB!important}
 #p-calorieflow{--accent:#007673} :root[data-theme=dark] #p-calorieflow{--accent:#6BC3BF} [data-theme=dark] [style*="color:#007673"]{color:#6BC3BF!important}
 #p-openfeedback{--accent:#89497C} :root[data-theme=dark] #p-openfeedback{--accent:#D39DC7} [data-theme=dark] [style*="color:#89497C"]{color:#D39DC7!important}
+#p-opio{--accent:#934563} :root[data-theme=dark] #p-opio{--accent:#DE9BB1} [data-theme=dark] [style*="color:#934563"]{color:#DE9BB1!important}
 #p-jarvis{--accent:#855A00} :root[data-theme=dark] #p-jarvis{--accent:#CFAB72} [data-theme=dark] [style*="color:#855A00"]{color:#CFAB72!important}
 #p-adeo,#adeo-gate{--accent:#00718D} :root[data-theme=dark] #p-adeo,:root[data-theme=dark] #adeo-gate{--accent:#6EBED5} [data-theme=dark] [style*="color:#00718D"]{color:#6EBED5!important}
 #p-allpokemon{--accent:#984646} :root[data-theme=dark] #p-allpokemon{--accent:#E29C99} [data-theme=dark] [style*="color:#984646"]{color:#E29C99!important}
@@ -177,6 +178,7 @@ button:active{transform:scale(.96)}
 .cab-info h3{font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:clamp(30px,3.4vw,46px);line-height:.95;margin:0}
 .cab-meta{font-size:11.5px;color:var(--mute)}
 .cab-meta i{font-style:normal;color:var(--ink)}
+.cab-status{color:var(--accent);font-weight:500}
 .cab-desc{margin:0;font-family:var(--body);font-size:15px;color:var(--ink2)}
 .cab-open{margin-top:auto;align-self:flex-start;font-size:11px;text-transform:uppercase;letter-spacing:.12em;padding:9px 14px;border:var(--line) solid var(--ink);border-radius:999px;transition:background-color .2s,color .2s}
 .cab-open:hover{background:var(--ink);color:var(--paper)!important}
@@ -228,6 +230,19 @@ WHERE THE
           <span style="font-family: var(--mono2); font-size: 11px; text-transform: uppercase; letter-spacing: 0.12em; color: var(--mute);">Recent works</span>
         </div>
         <div data-works-grid style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:var(--gutter)">
+          <a href="#/opio" style="display:block;border:1px solid var(--rule);background:var(--paper);min-width:0" class="hov-border">
+            <div style="aspect-ratio:4/3;background:#B76A9A;position:relative;overflow:hidden;border-bottom:1px solid var(--rule)">
+              <img src="assets/opio-cover-card.webp" alt="Opio: The Litigation lead. Opio pushes a proven fact. The analyst decides." style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
+            </div>
+            <div style="padding:14px 16px 18px;display:flex;flex-direction:column;gap:8px">
+              <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px">
+                <h3 style="font-family:var(--disp);font-weight:700;font-size:28px;line-height:1;text-transform:uppercase;margin:0">Opio</h3>
+                <span style="font-family:var(--mono2);font-size:12px;color:#934563">01 / Agent</span>
+              </div>
+              <div style="font-family:var(--mono2);font-size:11.5px;color:var(--mute)">Product Designer &nbsp;·&nbsp; Interactive Prototype &nbsp;·&nbsp; <span class="card-ext" role="link" tabindex="0" data-href="https://claude.ai/artifact/FXpSJbtBksCMTGuCqt43hA" aria-label="Prototype (opens in new tab)">Prototype<span aria-hidden="true">&nbsp;↗</span></span></div>
+              <p style="margin:0;color:var(--ink2);font-size:14px;max-width:44ch">An AI for financial due diligence that finds legal disputes in a deal's data room before anyone asks, and a proactivity model the next leads can reuse.</p>
+            </div>
+          </a>
           <a href="#/jarvis" style="display:block;border:1px solid var(--rule);background:var(--paper);min-width:0" class="hov-border">
             <div style="aspect-ratio:4/3;background:#0E1211;position:relative;overflow:hidden;border-bottom:1px solid var(--rule)">
               <img src="assets/jarvis-cover.png" alt="JARVIS agent console: current task, step ledger, and an irreversible send confirmation." style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
@@ -235,7 +250,7 @@ WHERE THE
             <div style="padding:14px 16px 18px;display:flex;flex-direction:column;gap:8px">
               <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px">
                 <h3 style="font-family:var(--disp);font-weight:700;font-size:28px;line-height:1;text-transform:uppercase;margin:0">JARVIS²</h3>
-                <span style="font-family:var(--mono2);font-size:12px;color:#855A00">01 / Agent</span>
+                <span style="font-family:var(--mono2);font-size:12px;color:#855A00">02 / Agent</span>
               </div>
               <div style="font-family:var(--mono2);font-size:11.5px;color:var(--mute)">UX/UI audit &amp; interactive prototype &nbsp;·&nbsp; <span style="white-space:nowrap">2026</span> &nbsp;·&nbsp; <span class="card-ext" role="link" tabindex="0" data-href="https://claude.ai/artifact/ByKYa8pdVHP2zus4wPPuGN" aria-label="Prototype (opens in new tab)">Prototype<span aria-hidden="true">&nbsp;↗</span></span></div>
               <p style="margin:0;color:var(--ink2);font-size:14px;max-width:44ch">Operator interface for an AI agent that runs your ERP. It looks at the screen like a human operator, recognises forms visually, and clicks.</p>
@@ -249,7 +264,7 @@ WHERE THE
             <div style="padding:14px 16px 18px;display:flex;flex-direction:column;gap:8px">
               <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px">
                 <h3 style="font-family:var(--disp);font-weight:700;font-size:28px;line-height:1;text-transform:uppercase;margin:0">Fieldnote Synthesis</h3>
-                <span style="font-family:var(--mono2);font-size:12px;color:#755093">02 / Agent</span>
+                <span style="font-family:var(--mono2);font-size:12px;color:#755093">03 / Agent</span>
               </div>
               <div style="font-family:var(--mono2);font-size:11.5px;color:var(--mute)">Designer &amp; builder, solo &nbsp;·&nbsp; <span style="white-space:nowrap">2026</span> &nbsp;·&nbsp; <span class="card-ext" role="link" tabindex="0" data-href="https://fieldnote-synthesis.netlify.app/" aria-label="Live (opens in new tab)">Live<span aria-hidden="true">&nbsp;↗</span></span></div>
               <p style="margin:0;color:var(--ink2);font-size:14px;max-width:44ch">Research synthesis where every claim can be traced to a timestamp.</p>
@@ -263,7 +278,7 @@ WHERE THE
             <div style="padding:14px 16px 18px;display:flex;flex-direction:column;gap:8px">
               <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px">
                 <h3 style="font-family:var(--disp);font-weight:700;font-size:28px;line-height:1;text-transform:uppercase;margin:0">Open Feedback</h3>
-                <span style="font-family:var(--mono2);font-size:12px;color:#89497C">03 / Platform</span>
+                <span style="font-family:var(--mono2);font-size:12px;color:#89497C">04 / Platform</span>
               </div>
               <div style="font-family:var(--mono2);font-size:11.5px;color:var(--mute)">Product designer &amp; product owner &nbsp;·&nbsp; <span style="white-space:nowrap">2021–2024</span> &nbsp;·&nbsp; <i style="font-style:normal;font-family:var(--mono2);font-size:11.5px;color:#89497C">Shipped</i></div>
               <p style="margin:0;color:var(--ink2);font-size:14px;max-width:44ch">A credibility-analysis platform for journalists, scientists and fact-checkers to tell reliable sources from misinformation, at scale.</p>
@@ -277,7 +292,7 @@ WHERE THE
             <div style="padding:14px 16px 18px;display:flex;flex-direction:column;gap:8px">
               <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px">
                 <h3 style="font-family:var(--disp);font-weight:700;font-size:28px;line-height:1;text-transform:uppercase;margin:0">CalorieFlow</h3>
-                <span style="font-family:var(--mono2);font-size:12px;color:#007673">04 / PWA</span>
+                <span style="font-family:var(--mono2);font-size:12px;color:#007673">05 / PWA</span>
               </div>
               <div style="font-family:var(--mono2);font-size:11.5px;color:var(--mute)">Product designer &amp; builder, solo &nbsp;·&nbsp; <span style="white-space:nowrap">2026</span> &nbsp;·&nbsp; <span class="card-ext" role="link" tabindex="0" data-href="https://caloriesflow.replit.app/" aria-label="Live (opens in new tab)">Live<span aria-hidden="true">&nbsp;↗</span></span></div>
               <p style="margin:0;color:var(--ink2);font-size:14px;max-width:44ch">An AI-first nutrition app: describe a meal in plain words, correct the estimate, log it. Built by directing a coding agent from strict specs.</p>
@@ -291,7 +306,7 @@ WHERE THE
             <div style="padding:14px 16px 18px;display:flex;flex-direction:column;gap:8px">
               <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px">
                 <h3 style="font-family:var(--disp);font-weight:700;font-size:28px;line-height:1;text-transform:uppercase;margin:0">ADEO</h3>
-                <span style="font-family:var(--mono2);font-size:12px;color:#00718D">05 / Platform</span>
+                <span style="font-family:var(--mono2);font-size:12px;color:#00718D">06 / Platform</span>
               </div>
               <div style="font-family:var(--mono2);font-size:11.5px;color:var(--mute)">Product designer, discovery to delivery &nbsp;·&nbsp; <span style="white-space:nowrap">2024–2026</span> &nbsp;·&nbsp; <i style="font-style:normal;font-family:var(--mono2);font-size:11.5px;color:#00718D">Shipped</i></div>
               <p style="margin:0;color:var(--ink2);font-size:14px;max-width:44ch">A product data ecosystem used across multiple Business Units in a large retail environment. The platform supported the complete product lifecycle — from product data creation and enrichment to governance, operational monitoring, and distribution across channels.</p>
@@ -305,7 +320,7 @@ WHERE THE
             <div style="padding:14px 16px 18px;display:flex;flex-direction:column;gap:8px">
               <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px">
                 <h3 style="font-family:var(--disp);font-weight:700;font-size:28px;line-height:1;text-transform:uppercase;margin:0">AllPokemon</h3>
-                <span style="font-family:var(--mono2);font-size:12px;color:#984646">06 / Platform</span>
+                <span style="font-family:var(--mono2);font-size:12px;color:#984646">07 / Platform</span>
               </div>
               <div style="font-family:var(--mono2);font-size:11.5px;color:var(--mute)">Product designer &amp; builder &nbsp;·&nbsp; <span style="white-space:nowrap">2023–2026</span> &nbsp;·&nbsp; <span class="card-ext" role="link" tabindex="0" data-href="https://teambuilder.allpokemon.info/" aria-label="Live (opens in new tab)">Live<span aria-hidden="true">&nbsp;↗</span></span></div>
               <p style="margin:0;color:var(--ink2);font-size:14px;max-width:44ch">A competitive Pokémon team builder, rebuilt from no-code to Astro and React so Google could rank it, with an AI chat that edits the same team the player does.</p>
@@ -343,15 +358,16 @@ WHERE THE
           <span style="font-family:var(--mono2);font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--mute)">Contents</span>
         </div>
         <ol style="list-style:none;margin:0;padding:0;font-family:var(--mono2);font-size:12px">
-          <li style="display:grid;grid-template-columns:32px 1fr auto;gap:12px;padding:7px 0;border-bottom:1px solid var(--ruleSoft)"><span style="color:var(--mute)">01</span><a href="#/jarvis">JARVIS² — operator interface for a local RPA agent on legacy ERP</a><span style="color:var(--mute)">prototype</span></li>
-          <li style="display:grid;grid-template-columns:32px 1fr auto;gap:12px;padding:7px 0;border-bottom:1px solid var(--ruleSoft)"><span style="color:var(--mute)">02</span><a href="#/fieldnote">Fieldnote Synthesis — dossier, 8 sections</a><span style="color:var(--mute)">personal build</span></li>
-          <li style="display:grid;grid-template-columns:32px 1fr auto;gap:12px;padding:7px 0;border-bottom:1px solid var(--ruleSoft)"><span style="color:var(--mute)">03</span><a href="#/openfeedback">Open Feedback — disinformation database for the European Commission</a><span style="color:var(--mute)">shipped</span></li>
-          <li style="display:grid;grid-template-columns:32px 1fr auto;gap:12px;padding:7px 0;border-bottom:1px solid var(--ruleSoft)"><span style="color:var(--mute)">04</span><a href="#/calorieflow">CalorieFlow — AI calorie tracker, designed and built solo, 40+ users</a><span style="color:var(--mute)">live</span></li>
-          <li style="display:grid;grid-template-columns:32px 1fr auto;gap:12px;padding:7px 0;border-bottom:1px solid var(--ruleSoft)"><span style="color:var(--mute)">05</span><a href="#/adeo">ADEO — product data platforms, time-to-market 45 → 15 days</a><span style="color:var(--mute)">shipped</span></li>
-          <li style="display:grid;grid-template-columns:32px 1fr auto;gap:12px;padding:7px 0;border-bottom:1px solid var(--ruleSoft)"><span style="color:var(--mute)">06</span><a href="#/allpokemon">AllPokemon — Pokémon team builder rebuilt for search and in-builder AI chat, 313 signups</a><span style="color:var(--mute)">live</span></li>
-          <li style="display:grid;grid-template-columns:32px 1fr auto;gap:12px;padding:7px 0;border-bottom:1px solid var(--ruleSoft)"><span style="color:var(--mute)">07</span><a href="#/suez">SUEZ — water monitoring, three role-based interfaces</a><span style="color:var(--mute)">shipped</span></li>
-          <li style="display:grid;grid-template-columns:32px 1fr auto;gap:12px;padding:7px 0;border-bottom:1px solid var(--ruleSoft)"><span style="color:var(--mute)">08</span><a href="#/ubitik">My Project Companion — white-label app, 9 languages</a><span style="color:var(--mute)">live</span></li>
-          <li style="display:grid;grid-template-columns:32px 1fr auto;gap:12px;padding:7px 0;border-bottom:1px solid var(--ruleSoft)"><span style="color:var(--mute)">09</span><a href="#/asapp">ASAPP — panic button security app for commercial users in England: wireframes, UI, prototype, design system</a><span style="color:var(--mute)">live</span></li>
+          <li style="display:grid;grid-template-columns:32px 1fr auto;gap:12px;padding:7px 0;border-bottom:1px solid var(--ruleSoft)"><span style="color:var(--mute)">01</span><a href="#/opio">Opio — AI that brings litigation findings to deal analysts, unasked</a><span style="color:var(--mute)">prototype</span></li>
+          <li style="display:grid;grid-template-columns:32px 1fr auto;gap:12px;padding:7px 0;border-bottom:1px solid var(--ruleSoft)"><span style="color:var(--mute)">02</span><a href="#/jarvis">JARVIS² — operator interface for a local RPA agent on legacy ERP</a><span style="color:var(--mute)">prototype</span></li>
+          <li style="display:grid;grid-template-columns:32px 1fr auto;gap:12px;padding:7px 0;border-bottom:1px solid var(--ruleSoft)"><span style="color:var(--mute)">03</span><a href="#/fieldnote">Fieldnote Synthesis — dossier, 8 sections</a><span style="color:var(--mute)">personal build</span></li>
+          <li style="display:grid;grid-template-columns:32px 1fr auto;gap:12px;padding:7px 0;border-bottom:1px solid var(--ruleSoft)"><span style="color:var(--mute)">04</span><a href="#/openfeedback">Open Feedback — disinformation database for the European Commission</a><span style="color:var(--mute)">shipped</span></li>
+          <li style="display:grid;grid-template-columns:32px 1fr auto;gap:12px;padding:7px 0;border-bottom:1px solid var(--ruleSoft)"><span style="color:var(--mute)">05</span><a href="#/calorieflow">CalorieFlow — AI calorie tracker, designed and built solo, 40+ users</a><span style="color:var(--mute)">live</span></li>
+          <li style="display:grid;grid-template-columns:32px 1fr auto;gap:12px;padding:7px 0;border-bottom:1px solid var(--ruleSoft)"><span style="color:var(--mute)">06</span><a href="#/adeo">ADEO — product data platforms, time-to-market 45 → 15 days</a><span style="color:var(--mute)">shipped</span></li>
+          <li style="display:grid;grid-template-columns:32px 1fr auto;gap:12px;padding:7px 0;border-bottom:1px solid var(--ruleSoft)"><span style="color:var(--mute)">07</span><a href="#/allpokemon">AllPokemon — Pokémon team builder rebuilt for search and in-builder AI chat, 313 signups</a><span style="color:var(--mute)">live</span></li>
+          <li style="display:grid;grid-template-columns:32px 1fr auto;gap:12px;padding:7px 0;border-bottom:1px solid var(--ruleSoft)"><span style="color:var(--mute)">08</span><a href="#/suez">SUEZ — water monitoring, three role-based interfaces</a><span style="color:var(--mute)">shipped</span></li>
+          <li style="display:grid;grid-template-columns:32px 1fr auto;gap:12px;padding:7px 0;border-bottom:1px solid var(--ruleSoft)"><span style="color:var(--mute)">09</span><a href="#/ubitik">My Project Companion — white-label app, 9 languages</a><span style="color:var(--mute)">live</span></li>
+          <li style="display:grid;grid-template-columns:32px 1fr auto;gap:12px;padding:7px 0;border-bottom:1px solid var(--ruleSoft)"><span style="color:var(--mute)">10</span><a href="#/asapp">ASAPP — panic button security app for commercial users in England: wireframes, UI, prototype, design system</a><span style="color:var(--mute)">live</span></li>
         </ol>
       </div>
 
@@ -390,22 +406,35 @@ WHERE THE
       <a href="#/contact" style="color:var(--mute)">Contact</a>
       <button type="button" data-themetoggle aria-label="Switch to dark theme" style="margin-left:auto;background:none;border:0;padding:0;color:var(--mute);font:inherit;cursor:pointer"><span data-theme-icon aria-hidden="true">&#9680;</span> <span data-theme-label>Dark</span></button>
     </nav>
-    <div style="flex:0 1 auto;text-align:right;font-family:var(--mono2);font-size:12px;color:var(--mute)"><b style="font-weight:500;color:var(--ink2)">9 projects</b></div>
+    <div style="flex:0 1 auto;text-align:right;font-family:var(--mono2);font-size:12px;color:var(--mute)"><b style="font-weight:500;color:var(--ink2)">10 projects</b></div>
   </header>
   <div style="display:flex;flex-wrap:wrap;gap:14px var(--gutter);align-items:flex-end;padding:36px var(--edge) 28px;border-bottom:1px solid var(--ink)">
     <div style="flex:0 1 200px;font-family:var(--mono2);font-size:12px;color:var(--mute)"><a href="#/">← Back to index</a></div>
     <div style="flex:1 1 480px;min-width:0">
       <h1 style="font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:clamp(56px,9vw,132px);line-height:.88;margin:0;letter-spacing:-.01em">Works</h1>
-      <div style="margin-top:10px;font-family:var(--mono2);font-size:12px;color:var(--mute)">Nine entries &nbsp;·&nbsp; all nine filed &nbsp;·&nbsp; <b style="font-weight:500;color:var(--ink2)">2015 – 2026</b></div>
+      <div style="margin-top:10px;font-family:var(--mono2);font-size:12px;color:var(--mute)">Ten entries &nbsp;·&nbsp; all ten filed &nbsp;·&nbsp; <b style="font-weight:500;color:var(--ink2)">2015 – 2026</b></div>
     </div>
   </div>
 
   <main style="padding:40px var(--edge) 72px;display:flex;flex-direction:column;gap:20px">
     <div style="display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--ink);padding-top:10px">
-      <span style="font-family:var(--disp);font-weight:700;font-size:30px;line-height:.9">01–09</span>
+      <span style="font-family:var(--disp);font-weight:700;font-size:30px;line-height:.9">01–10</span>
       <span style="font-family:var(--mono2);font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--mute)">All works</span>
     </div>
     <div data-works-grid style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:var(--gutter)">
+          <a href="#/opio" style="display:block;border:1px solid var(--rule);background:var(--paper);min-width:0" class="hov-border">
+            <div style="aspect-ratio:4/3;background:#B76A9A;position:relative;overflow:hidden;border-bottom:1px solid var(--rule)">
+              <img src="assets/opio-cover-card.webp" alt="Opio: The Litigation lead. Opio pushes a proven fact. The analyst decides." style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
+            </div>
+            <div style="padding:14px 16px 18px;display:flex;flex-direction:column;gap:8px">
+              <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px">
+                <h3 style="font-family:var(--disp);font-weight:700;font-size:28px;line-height:1;text-transform:uppercase;margin:0">Opio</h3>
+                <span style="font-family:var(--mono2);font-size:12px;color:#934563">01 / Agent</span>
+              </div>
+              <div style="font-family:var(--mono2);font-size:11.5px;color:var(--mute)">Product designer &nbsp;·&nbsp; <span style="white-space:nowrap">2026</span> &nbsp;·&nbsp; <span class="card-ext" role="link" tabindex="0" data-href="https://claude.ai/artifact/FXpSJbtBksCMTGuCqt43hA" aria-label="Prototype (opens in new tab)">Prototype<span aria-hidden="true">&nbsp;↗</span></span></div>
+              <p style="margin:0;color:var(--ink2);font-size:14px;max-width:44ch">An AI for financial due diligence that finds legal disputes in a deal's data room before anyone asks, and a proactivity model the next leads can reuse.</p>
+            </div>
+          </a>
           <a href="#/jarvis" style="display:block;border:1px solid var(--rule);background:var(--paper);min-width:0" class="hov-border">
             <div style="aspect-ratio:4/3;background:#0E1211;position:relative;overflow:hidden;border-bottom:1px solid var(--rule)">
               <img src="assets/jarvis-cover.png" alt="JARVIS agent console: current task, step ledger, and an irreversible send confirmation." style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
@@ -413,7 +442,7 @@ WHERE THE
             <div style="padding:14px 16px 18px;display:flex;flex-direction:column;gap:8px">
               <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px">
                 <h3 style="font-family:var(--disp);font-weight:700;font-size:28px;line-height:1;text-transform:uppercase;margin:0">JARVIS²</h3>
-                <span style="font-family:var(--mono2);font-size:12px;color:#855A00">01 / Agent</span>
+                <span style="font-family:var(--mono2);font-size:12px;color:#855A00">02 / Agent</span>
               </div>
               <div style="font-family:var(--mono2);font-size:11.5px;color:var(--mute)">UX/UI audit &amp; interactive prototype &nbsp;·&nbsp; <span style="white-space:nowrap">2026</span> &nbsp;·&nbsp; <span class="card-ext" role="link" tabindex="0" data-href="https://claude.ai/artifact/ByKYa8pdVHP2zus4wPPuGN" aria-label="Prototype (opens in new tab)">Prototype<span aria-hidden="true">&nbsp;↗</span></span></div>
               <p style="margin:0;color:var(--ink2);font-size:14px;max-width:44ch">Operator interface for an AI agent that runs your ERP. It looks at the screen like a human operator, recognises forms visually, and clicks.</p>
@@ -426,7 +455,7 @@ WHERE THE
             <div style="padding:14px 16px 18px;display:flex;flex-direction:column;gap:8px">
               <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px">
                 <h3 style="font-family:var(--disp);font-weight:700;font-size:28px;line-height:1;text-transform:uppercase;margin:0">Fieldnote Synthesis</h3>
-                <span style="font-family:var(--mono2);font-size:12px;color:#755093">02 / Agent</span>
+                <span style="font-family:var(--mono2);font-size:12px;color:#755093">03 / Agent</span>
               </div>
               <div style="font-family:var(--mono2);font-size:11.5px;color:var(--mute)">Designer &amp; builder, solo &nbsp;·&nbsp; <span style="white-space:nowrap">2026</span> &nbsp;·&nbsp; <span class="card-ext" role="link" tabindex="0" data-href="https://fieldnote-synthesis.netlify.app/" aria-label="Live (opens in new tab)">Live<span aria-hidden="true">&nbsp;↗</span></span></div>
               <p style="margin:0;color:var(--ink2);font-size:14px;max-width:44ch">Research synthesis where every claim can be traced to a timestamp.</p>
@@ -439,7 +468,7 @@ WHERE THE
             <div style="padding:14px 16px 18px;display:flex;flex-direction:column;gap:8px">
               <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px">
                 <h3 style="font-family:var(--disp);font-weight:700;font-size:28px;line-height:1;text-transform:uppercase;margin:0">Open Feedback</h3>
-                <span style="font-family:var(--mono2);font-size:12px;color:#89497C">03 / Platform</span>
+                <span style="font-family:var(--mono2);font-size:12px;color:#89497C">04 / Platform</span>
               </div>
               <div style="font-family:var(--mono2);font-size:11.5px;color:var(--mute)">Product designer &amp; product owner &nbsp;·&nbsp; <span style="white-space:nowrap">2021–2024</span> &nbsp;·&nbsp; <i style="font-style:normal;font-family:var(--mono2);font-size:11.5px;color:#89497C">Shipped</i></div>
               <p style="margin:0;color:var(--ink2);font-size:14px;max-width:44ch">A credibility-analysis platform for journalists, scientists and fact-checkers to tell reliable sources from misinformation, at scale.</p>
@@ -452,7 +481,7 @@ WHERE THE
             <div style="padding:14px 16px 18px;display:flex;flex-direction:column;gap:8px">
               <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px">
                 <h3 style="font-family:var(--disp);font-weight:700;font-size:28px;line-height:1;text-transform:uppercase;margin:0">CalorieFlow</h3>
-                <span style="font-family:var(--mono2);font-size:12px;color:#007673">04 / PWA</span>
+                <span style="font-family:var(--mono2);font-size:12px;color:#007673">05 / PWA</span>
               </div>
               <div style="font-family:var(--mono2);font-size:11.5px;color:var(--mute)">Product designer &amp; builder, solo &nbsp;·&nbsp; <span style="white-space:nowrap">2026</span> &nbsp;·&nbsp; <span class="card-ext" role="link" tabindex="0" data-href="https://caloriesflow.replit.app/" aria-label="Live (opens in new tab)">Live<span aria-hidden="true">&nbsp;↗</span></span></div>
               <p style="margin:0;color:var(--ink2);font-size:14px;max-width:44ch">An AI-first nutrition app: describe a meal in plain words, correct the estimate, log it. Built by directing a coding agent from strict specs.</p>
@@ -465,7 +494,7 @@ WHERE THE
             <div style="padding:14px 16px 18px;display:flex;flex-direction:column;gap:8px">
               <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px">
                 <h3 style="font-family:var(--disp);font-weight:700;font-size:28px;line-height:1;text-transform:uppercase;margin:0">ADEO</h3>
-                <span style="font-family:var(--mono2);font-size:12px;color:#00718D">05 / Platform</span>
+                <span style="font-family:var(--mono2);font-size:12px;color:#00718D">06 / Platform</span>
               </div>
               <div style="font-family:var(--mono2);font-size:11.5px;color:var(--mute)">Product designer, discovery to delivery &nbsp;·&nbsp; <span style="white-space:nowrap">2024–2026</span> &nbsp;·&nbsp; <i style="font-style:normal;font-family:var(--mono2);font-size:11.5px;color:#00718D">Shipped</i></div>
               <p style="margin:0;color:var(--ink2);font-size:14px;max-width:44ch">A product data ecosystem used across multiple Business Units in a large retail environment. The platform supported the complete product lifecycle — from product data creation and enrichment to governance, operational monitoring, and distribution across channels.</p>
@@ -478,7 +507,7 @@ WHERE THE
             <div style="padding:14px 16px 18px;display:flex;flex-direction:column;gap:8px">
               <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px">
                 <h3 style="font-family:var(--disp);font-weight:700;font-size:28px;line-height:1;text-transform:uppercase;margin:0">AllPokemon</h3>
-                <span style="font-family:var(--mono2);font-size:12px;color:#984646">06 / Platform</span>
+                <span style="font-family:var(--mono2);font-size:12px;color:#984646">07 / Platform</span>
               </div>
               <div style="font-family:var(--mono2);font-size:11.5px;color:var(--mute)">Product designer &amp; builder &nbsp;·&nbsp; <span style="white-space:nowrap">2023–2026</span> &nbsp;·&nbsp; <span class="card-ext" role="link" tabindex="0" data-href="https://teambuilder.allpokemon.info/" aria-label="Live (opens in new tab)">Live<span aria-hidden="true">&nbsp;↗</span></span></div>
               <p style="margin:0;color:var(--ink2);font-size:14px;max-width:44ch">A competitive Pokémon team builder, rebuilt from no-code to Astro and React so Google could rank it, with an AI chat that edits the same team the player does.</p>
@@ -491,7 +520,7 @@ WHERE THE
             <div style="padding:14px 16px 18px;display:flex;flex-direction:column;gap:8px">
               <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px">
                 <h3 style="font-family:var(--disp);font-weight:700;font-size:28px;line-height:1;text-transform:uppercase;margin:0">SUEZ</h3>
-                <span style="font-family:var(--mono2);font-size:12px;color:#21689E">07 / Dashboards</span>
+                <span style="font-family:var(--mono2);font-size:12px;color:#21689E">08 / Dashboards</span>
               </div>
               <div style="font-family:var(--mono2);font-size:11.5px;color:var(--mute)">Product designer &nbsp;·&nbsp; <span style="white-space:nowrap">2020–2021</span> &nbsp;·&nbsp; <i style="font-style:normal;font-family:var(--mono2);font-size:11.5px;color:#21689E">Shipped</i></div>
               <p style="margin:0;color:var(--ink2);font-size:14px;max-width:44ch">Three users, one water network: from the internal supervision tool to the client dashboards, a tangled legacy turned into ergonomic, role-appropriate interfaces.</p>
@@ -504,7 +533,7 @@ WHERE THE
             <div style="padding:14px 16px 18px;display:flex;flex-direction:column;gap:8px">
               <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px">
                 <h3 style="font-family:var(--disp);font-weight:700;font-size:28px;line-height:1;text-transform:uppercase;margin:0">My Project Companion</h3>
-                <span style="font-family:var(--mono2);font-size:12px;color:#525CA1">08 / App</span>
+                <span style="font-family:var(--mono2);font-size:12px;color:#525CA1">09 / App</span>
               </div>
               <div style="font-family:var(--mono2);font-size:11.5px;color:var(--mute)">Product designer &nbsp;·&nbsp; <span style="white-space:nowrap">2020–2022</span> &nbsp;·&nbsp; <span class="card-ext" role="link" tabindex="0" data-href="https://play.google.com/store/apps/details?id=com.ubitik.scoplan" aria-label="Live (opens in new tab)">Live<span aria-hidden="true">&nbsp;↗</span></span></div>
               <p style="margin:0;color:var(--ink2);font-size:14px;max-width:44ch">End-to-end product design of a B2B2C mobile app connecting families building a home with their constructeur — designed from a brief in 2020, still live and adopted by home builders across France.</p>
@@ -517,7 +546,7 @@ WHERE THE
             <div style="padding:14px 16px 18px;display:flex;flex-direction:column;gap:8px">
               <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px">
                 <h3 style="font-family:var(--disp);font-weight:700;font-size:28px;line-height:1;text-transform:uppercase;margin:0">ASAPP</h3>
-                <span style="font-family:var(--mono2);font-size:12px;color:#944E21">09 / App</span>
+                <span style="font-family:var(--mono2);font-size:12px;color:#944E21">10 / App</span>
               </div>
               <div style="font-family:var(--mono2);font-size:11.5px;color:var(--mute)">Product designer &amp; design systems specialist &nbsp;·&nbsp; <span style="white-space:nowrap">2019–2020</span> &nbsp;·&nbsp; <span class="card-ext" role="link" tabindex="0" data-href="https://play.google.com/store/apps/details?id=uk.co.asapp.security" aria-label="Live (opens in new tab)">Live<span aria-hidden="true">&nbsp;↗</span></span></div>
               <p style="margin:0;color:var(--ink2);font-size:14px;max-width:44ch">Panic Button for Commercial Users in England, it's a security app. I delivered wireframes, UI, an interactive prototype, a design system and graphic supports.</p>
@@ -527,7 +556,7 @@ WHERE THE
   </main>
 
   <footer style="border-top:1px solid var(--ink);padding:18px var(--edge);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-family:var(--mono2);font-size:12px;color:var(--mute)">
-    <span>Irina Zubareva — Structured Archive</span><span>09 entries · 09 filed</span>
+    <span>Irina Zubareva — Structured Archive</span><span>10 entries · 10 filed</span>
   </footer>
 </section>
 
@@ -742,6 +771,307 @@ WHERE THE
   </div>
 </section>
 
+<section class="page" id="p-opio" data-screen-label="Opio dossier" style="--dt:#934563;--dtPale:#F3DCE4;--dtInk:#4A1529">
+  <header style="display:flex;flex-wrap:wrap;gap:14px var(--gutter);align-items:baseline;justify-content:space-between;padding:22px var(--edge);border-bottom:1px solid var(--ink)">
+    <div style="flex:1 1 260px;font-family:var(--mono2);font-size:12px"><span style="font-weight:500;color:var(--ink)">Irina Zubareva</span><span style="color:var(--mute)">&nbsp;— Senior Product Designer</span></div>
+    <button type="button" data-navtoggle aria-label="Menu" style="display:none;order:2;margin-left:auto;background:none;border:1px solid var(--ink);color:var(--ink);font-family:var(--mono2);font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding:7px 11px;cursor:pointer">Menu</button>
+    <nav data-mainnav style="flex:1 1 260px;display:flex;gap:28px;font-family:var(--mono2);font-size:12px">
+      <a href="#/" style="color:var(--mute)">Index</a>
+      <a href="#/works" style="color:var(--mute)">Works</a>
+      <a href="#/about" style="color:var(--mute)">About</a>
+      <a href="#/contact" style="color:var(--mute)">Contact</a>
+      <button type="button" data-themetoggle aria-label="Switch to dark theme" style="margin-left:auto;background:none;border:0;padding:0;color:var(--mute);font:inherit;cursor:pointer"><span data-theme-icon aria-hidden="true">&#9680;</span> <span data-theme-label>Dark</span></button>
+    </nav>
+    <div style="flex:0 1 auto;text-align:right;font-family:var(--mono2);font-size:12px;color:var(--mute)">Dossier &nbsp;<b style="font-weight:500;color:var(--ink2)">10</b></div>
+  </header>
+
+  <div style="display:flex;flex-wrap:wrap;gap:14px var(--gutter);align-items:flex-end;padding:36px var(--edge) 28px;border-bottom:1px solid var(--ink)">
+    <div style="flex:0 1 200px;font-family:var(--mono2);font-size:12px;color:var(--mute)"><a href="#/works">← Back to works</a></div>
+    <div style="flex:1 1 480px;min-width:0">
+      <h1 style="font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:clamp(48px,7.4vw,104px);line-height:.88;margin:0;letter-spacing:-.01em">Opio: an AI that brings findings to the analyst, without being asked</h1>
+      <div style="margin-top:12px;font-family:var(--mono2);font-size:12px;color:var(--mute)">Role: Product Designer, solo &nbsp;·&nbsp; Client: <b style="font-weight:500;color:var(--ink2)">Opio</b> &nbsp;·&nbsp; <a href="https://claude.ai/artifact/FXpSJbtBksCMTGuCqt43hA" target="_blank" rel="noopener" style="color:var(--dt);text-decoration:underline;text-underline-offset:2px">Prototype</a></div>
+    </div>
+  </div>
+
+  <div style="display:flex;flex-wrap:wrap;align-items:flex-start;gap:var(--gutter);padding:0 var(--edge) 80px;overflow:visible">
+    <aside data-dossier-aside style="flex:0 1 240px;min-width:200px;padding-top:32px;position:sticky;top:12px;align-self:flex-start;height:fit-content;max-height:calc(100vh - 24px);overflow-y:auto;overscroll-behavior:contain;display:flex;flex-direction:column;gap:22px">
+      <details open><summary style="cursor:pointer;font-family:var(--mono2);font-size:12px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);padding:12px 14px;border:1px solid var(--ink);background:var(--paper2);list-style:none">Dossier details &amp; sections<span data-fold-icon aria-hidden="true" style="font-family:var(--disp);font-size:16px;line-height:1"></span></summary><div style="display:flex;flex-direction:column;gap:22px;padding-top:18px">
+      <div style="display: flex; border: 1px solid var(--rule); gap: 10px; border-width: 0px"><span style="flex:1;height:22px;background:var(--dt)"></span><span style="flex:1;height:22px;background:var(--dtPale)"></span></div>
+      <dl style="margin:0;font-family:var(--mono2);font-size:12px">
+        <dt style="font-family:var(--mono2);font-size:12px;color:var(--mute)">Role</dt><dd style="margin:0 0 12px;color:var(--ink)">Product designer, solo: strategy, flows, states, Figma, coded prototype, review</dd>
+        <dt style="font-family:var(--mono2);font-size:12px;color:var(--mute)">Client</dt><dd style="margin:0 0 12px;color:var(--ink)">Opio</dd>
+        <dt style="font-family:var(--mono2);font-size:12px;color:var(--mute)">Deliverables</dt><dd style="margin:0 0 12px;color:var(--ink)">Strategy note, Figma screens on Opio's library, clickable prototype, 23-slide review</dd>
+        <dt style="font-family:var(--mono2);font-size:12px;color:var(--mute)">Prototype</dt><dd style="margin:0 0 12px;color:var(--ink);word-break:break-word"><a href="https://claude.ai/artifact/FXpSJbtBksCMTGuCqt43hA" target="_blank" rel="noopener" style="color:var(--dt);text-decoration:underline;text-underline-offset:2px">Prototype</a></dd>
+        <dt style="font-family:var(--mono2);font-size:12px;color:var(--mute)">Tags</dt>
+        <dd style="margin:0;color:var(--ink)">
+          <ul style="display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 0;padding:0;list-style:none">
+            <li style="font-family:var(--mono2);font-size:11px;padding:3px 7px;border:1px solid var(--rule);color:var(--ink2)">Figma</li>
+            <li style="font-family:var(--mono2);font-size:11px;padding:3px 7px;border:1px solid var(--rule);color:var(--ink2)">Code</li>
+          </ul>
+        </dd>
+      </dl>
+      <div>
+        <span style="font-family:var(--mono2);font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--mute)">Sections</span>
+        <ol style="list-style:none;margin:8px 0 0;padding:0;font-family:var(--mono2);font-size:12px">
+          <li><a href="#o01" style="display:grid;grid-template-columns:28px 1fr;gap:8px;padding:6px 0;border-bottom:1px solid var(--ruleSoft);color:var(--mute)"><b style="font-weight:500;color:var(--dt)">01</b>The brief</a></li>
+          <li><a href="#o02" style="display:grid;grid-template-columns:28px 1fr;gap:8px;padding:6px 0;border-bottom:1px solid var(--ruleSoft);color:var(--mute)"><b style="font-weight:500;color:var(--dt)">02</b>Reframing it as a proactivity model</a></li>
+          <li><a href="#o03" style="display:grid;grid-template-columns:28px 1fr;gap:8px;padding:6px 0;border-bottom:1px solid var(--ruleSoft);color:var(--mute)"><b style="font-weight:500;color:var(--dt)">03</b>Be told: it starts on Home</a></li>
+          <li><a href="#o04" style="display:grid;grid-template-columns:28px 1fr;gap:8px;padding:6px 0;border-bottom:1px solid var(--ruleSoft);color:var(--mute)"><b style="font-weight:500;color:var(--dt)">04</b>A list light enough to scan</a></li>
+          <li><a href="#o05" style="display:grid;grid-template-columns:28px 1fr;gap:8px;padding:6px 0;border-bottom:1px solid var(--ruleSoft);color:var(--mute)"><b style="font-weight:500;color:var(--dt)">05</b>Every amount opens its proof</a></li>
+          <li><a href="#o06" style="display:grid;grid-template-columns:28px 1fr;gap:8px;padding:6px 0;border-bottom:1px solid var(--ruleSoft);color:var(--mute)"><b style="font-weight:500;color:var(--dt)">06</b>Eight states that never lie</a></li>
+          <li><a href="#o07" style="display:grid;grid-template-columns:28px 1fr;gap:8px;padding:6px 0;border-bottom:1px solid var(--ruleSoft);color:var(--mute)"><b style="font-weight:500;color:var(--dt)">07</b>When new documents arrive</a></li>
+          <li><a href="#o08" style="display:grid;grid-template-columns:28px 1fr;gap:8px;padding:6px 0;border-bottom:1px solid var(--ruleSoft);color:var(--mute)"><b style="font-weight:500;color:var(--dt)">08</b>One framework for the next leads</a></li>
+          <li><a href="#o09" style="display:grid;grid-template-columns:28px 1fr;gap:8px;padding:6px 0;border-bottom:1px solid var(--ruleSoft);color:var(--mute)"><b style="font-weight:500;color:var(--dt)">09</b>What I got wrong, and what I'd do differently</a></li>
+          <li><a href="#o10" style="display:grid;grid-template-columns:28px 1fr;gap:8px;padding:6px 0;border-bottom:1px solid var(--ruleSoft);color:var(--mute)"><b style="font-weight:500;color:var(--dt)">10</b>Metrics to measure</a></li>
+        </ol>
+      </div>
+      </div></details>
+    </aside>
+
+    <main style="flex:1 1 520px;min-width:0;padding-top:32px;display:flex;flex-direction:column">
+      <div style="border-top:1px solid var(--ink);padding-top:22px;margin-bottom:6px">
+        <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:16px">
+          <h2 style="font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:22px;margin:0;color:var(--ink)">The Litigation lead</h2>
+          <span style="font-family:var(--mono2);font-size:11px;color:var(--mute);text-transform:uppercase;letter-spacing:.08em">Review cover, November 2026</span>
+        </div>
+        <figure style="margin:0">
+          <img src="assets/opio-cover.webp" alt="Grainy pink to violet to blue gradient with OPIO in large serif letters, the title The Litigation lead and the line Opio pushes a proven fact. The analyst decides.">
+          <figcaption style="font-family:var(--mono2);font-size:11px;color:var(--mute);margin-top:9px;line-height:1.5">The line the whole project came down to: Opio pushes a proven fact, the analyst decides. All company names, disputes and amounts in the screens below are fictional sample data.</figcaption>
+        </figure>
+      </div>
+
+      <section id="o01" style="display:flex;flex-wrap:wrap;gap:var(--gutter);padding:28px 0 40px;border-top:1px solid var(--rule)">
+        <div style="flex:0 0 140px">
+          <span style="font-family:var(--disp);font-weight:700;font-size:64px;line-height:.9;color:var(--dt)">01</span>
+          <span style="display:block;margin-top:8px;font-family:var(--mono2);font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--mute);max-width:14ch">The brief</span>
+        </div>
+        <div style="flex:1 1 340px;min-width:0;display:flex;flex-direction:column;gap:14px">
+          <p style="margin:0;color:var(--ink2);max-width:58ch">Opio helps due diligence analysts when a company is being bought. It reads the seller's data room (contracts, ledgers, board minutes, lawyers' letters), answers questions in a chat and fills the analysts' Excel databook.</p>
+          <p style="margin:0;color:var(--ink2);max-width:58ch">A legal dispute hits the price of a deal, so the analyst has to find all of them. They are rarely in the Litigation folder: they hide in a lawyer's letter, board minutes, a €228 line in the ledger. And the chat only opens the documents a question needs, so it can never say "there are no other disputes".</p>
+          <p style="margin:0;color:var(--ink2);max-width:58ch">Opio asked for the <b style="font-weight:500;color:var(--ink)">Litigation lead</b>, where Opio finds disputes without being asked, and a <b style="font-weight:500;color:var(--ink)">proactivity model</b> for pushing findings without drowning the analyst. Plus two comparisons (cards vs table, one place vs where the analyst works).</p>
+          <p style="margin:0;border-left:2px solid var(--dt);background:var(--dtPale);color:var(--dtInk);padding:12px 14px;font-family:var(--mono2);font-size:12px;line-height:1.6;max-width:58ch">Opio's first litigation agent counted disputes twice, missed others, and said "no litigation found" for a register never computed. The lesson I designed around: a screen that lies destroys trust faster than an empty one.</p>
+        </div>
+      </section>
+
+      <section id="o02" style="display:flex;flex-wrap:wrap;gap:var(--gutter);padding:28px 0 40px;border-top:1px solid var(--rule)">
+        <div style="flex:0 0 140px">
+          <span style="font-family:var(--disp);font-weight:700;font-size:64px;line-height:.9;color:var(--dt)">02</span>
+          <span style="display:block;margin-top:8px;font-family:var(--mono2);font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--mute);max-width:14ch">Reframing it as a proactivity model</span>
+        </div>
+        <div style="flex:1 1 340px;min-width:0;display:flex;flex-direction:column;gap:14px">
+          <p style="margin:0;color:var(--ink2);max-width:58ch">I started from real analyst transcripts and field feedback. Users already asked the agent for checks they wished were automatic. Their worst case is not one finding too many, it is silence: a missed dispute, or a table that went wrong with nothing saying so.</p>
+          <p style="margin:0;color:var(--ink2);max-width:58ch">Halfway through I wrote a strategy note that challenged the brief and my own screens. The real ask was a reusable model, from "the analyst asks" to "Opio pushes a proven fact, the analyst decides", with Litigation as its first case. Opio never concludes: it shows what the documents say and the gap.</p>
+          <figure style="margin:0">
+            <img src="assets/opio-deck-directions.webp" alt="Review slide: three directions. 1, central lead page plus since your last visit, the backbone. 3, reconciliation with the seller's list, the detail view. 2, findings where the analyst works, the compared variant. Each with pros and cons." loading="lazy">
+            <figcaption style="font-family:var(--mono2);font-size:11px;color:var(--mute);margin-top:8px;line-height:1.5">Three directions, each with a role.</figcaption>
+          </figure>
+          <p style="margin:0;color:var(--ink2);max-width:58ch">One storyline with named fictional disputes ran through every screen: what Opio does, what the analyst does, and the edge cases at each step.</p>
+          <figure style="margin:0">
+            <img src="assets/opio-storyline.webp" alt="Figma storyline: six columns from Setup to Discover, Read and check, Refine, Dismiss and Be told, each with what Opio does, what the analyst does, and the edge cases that step shows." loading="lazy">
+            <figcaption style="font-family:var(--mono2);font-size:11px;color:var(--mute);margin-top:8px;line-height:1.5">Storyline in Figma, one fictional deal across the five moments.</figcaption>
+          </figure>
+          <figure style="margin:0">
+            <img src="assets/opio-deck-rules.webp" alt="Review slide: five rules every screen follows. Opio never judges. Every amount opens its proof. No total. Colour means look here. None has to be earned." loading="lazy">
+            <figcaption style="font-family:var(--mono2);font-size:11px;color:var(--mute);margin-top:8px;line-height:1.5">Five rules every screen follows.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="o03" style="display:flex;flex-wrap:wrap;gap:var(--gutter);padding:28px 0 40px;border-top:1px solid var(--rule)">
+        <div style="flex:0 0 140px">
+          <span style="font-family:var(--disp);font-weight:700;font-size:64px;line-height:.9;color:var(--dt)">03</span>
+          <span style="display:block;margin-top:8px;font-family:var(--mono2);font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--mute);max-width:14ch">Be told: it starts on Home</span>
+        </div>
+        <div style="flex:1 1 340px;min-width:0;display:flex;flex-direction:column;gap:14px">
+          <p style="margin:0;color:var(--ink2);max-width:58ch">The analyst launches nothing. Opio reads documents as they arrive, and Home shows one line per lead with what is new since the last visit. The sidebar says "1 new", never "6 to check": a count of work turns a lead into a queue.</p>
+          <p style="margin:0;border-left:2px solid var(--dt);background:var(--dtPale);color:var(--dtInk);padding:12px 14px;font-family:var(--mono2);font-size:12px;line-height:1.6;max-width:58ch">No notification feed: it separates the alert from where you act. Litigations is where findings are decided; the Databook is the read-only output for Excel.</p>
+          <figure style="margin:0">
+            <img src="assets/opio-home.webp" alt="Opio Home for a fictional deal: the chat input, and below it a Found by Opio block with one line for Litigations and one for EBITDA adjustments, each saying what is new since 13 Nov." loading="lazy">
+            <figcaption style="font-family:var(--mono2);font-size:11px;color:var(--mute);margin-top:8px;line-height:1.5">Home: one line per lead under the chat, what is new since the last visit, nothing to rank.</figcaption>
+          </figure>
+          <figure style="margin:0">
+            <img src="assets/opio-flow-discover.webp" alt="Workflow, Discover: the whole data room is read and classified, Opio starts the litigation check on its own and reads every document; if some cannot be read the result is Partial, if nothing is found it is None; the analyst is told by a badge and a line on Home, then opens the list." loading="lazy">
+            <figcaption style="font-family:var(--mono2);font-size:11px;color:var(--mute);margin-top:8px;line-height:1.5">Workflow 1, Discover: Opio starts on its own and nothing blocks the analyst. Every branch ends in an honest result, Partial or None, before anyone is told.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="o04" style="display:flex;flex-wrap:wrap;gap:var(--gutter);padding:28px 0 40px;border-top:1px solid var(--rule)">
+        <div style="flex:0 0 140px">
+          <span style="font-family:var(--disp);font-weight:700;font-size:64px;line-height:.9;color:var(--dt)">04</span>
+          <span style="display:block;margin-top:8px;font-family:var(--mono2);font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--mute);max-width:14ch">A list light enough to scan</span>
+        </div>
+        <div style="flex:1 1 340px;min-width:0;display:flex;flex-direction:column;gap:14px">
+          <p style="margin:0;color:var(--ink2);max-width:58ch">A data room holds 10 to 30 disputes. Each row has the name, <b style="font-weight:500;color:var(--ink)">one</b> tag saying why it needs you, one line on why it matters for the deal, a signed amount with where it lands, and at most one "✦" next step. New findings always land in To review.</p>
+          <p style="margin:0;color:var(--ink2);max-width:58ch">Claimed and provisioned amounts share one bar, so the gap shows without subtracting. Nothing that can't be added is totalled.</p>
+          <figure style="margin:0">
+            <img src="assets/opio-table.webp" alt="Litigations lead, table view: a since your last visit banner, KPIs for to review, claimed, provisioned, and a To review group of rows, each with one tag, a why line and a signed amount." loading="lazy">
+            <figcaption style="font-family:var(--mono2);font-size:11px;color:var(--mute);margin-top:8px;line-height:1.5">Table, the default: To review, Accepted, Rejected. Hover a row to accept or reject, with Undo.</figcaption>
+          </figure>
+          <figure style="margin:0">
+            <img src="assets/opio-cards.webp" alt="Litigations lead, cards view: three columns To review, Accepted and Rejected, with the same findings as cards." loading="lazy">
+            <figcaption style="font-family:var(--mono2);font-size:11px;color:var(--mute);margin-top:8px;line-height:1.5">Cards, the compared variant the brief asked for: the same data, decided by drag between columns. Table stayed the default because it is faster to scan and sort at this volume.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="o05" style="display:flex;flex-wrap:wrap;gap:var(--gutter);padding:28px 0 40px;border-top:1px solid var(--rule)">
+        <div style="flex:0 0 140px">
+          <span style="font-family:var(--disp);font-weight:700;font-size:64px;line-height:.9;color:var(--dt)">05</span>
+          <span style="display:block;margin-top:8px;font-family:var(--mono2);font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--mute);max-width:14ch">Every amount opens its proof</span>
+        </div>
+        <div style="flex:1 1 340px;min-width:0;display:flex;flex-direction:column;gap:14px">
+          <p style="margin:0;color:var(--ink2);max-width:58ch">The details panel shows who says what: the claim, the lawyer's estimate, the provision, the seller's figure. Each amount has a numbered footnote to its source. When documents disagree, a "≠" box shows both, without colour, and Opio does not pick one.</p>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px var(--gutter)">
+            <figure style="margin:0">
+              <img src="assets/opio-details.webp" alt="Details panel for a tax reassessment: who says what, a box saying these sources give different amounts with the provision in the notes and in the general ledger, where it lands per fiscal year, and Reject and Accept buttons." loading="lazy">
+              <figcaption style="font-family:var(--mono2);font-size:11px;color:var(--mute);margin-top:8px;line-height:1.5">Who says what, the "≠" box, and where the amount lands per year.</figcaption>
+            </figure>
+            <figure style="margin:0">
+              <img src="assets/opio-source.webp" alt="Source viewer in the same panel: a court summons with the sentence about the claimed amount outlined, and a link back to the dispute." loading="lazy">
+              <figcaption style="font-family:var(--mono2);font-size:11px;color:var(--mute);margin-top:8px;line-height:1.5">One click on "Claimed by the employee · €80k" opens the passage, outlined, with Back to the dispute. The list stays visible.</figcaption>
+            </figure>
+          </div>
+          <figure style="margin:0">
+            <img src="assets/opio-flow-read-check.webp" alt="Workflow, Read and check: the analyst picks a dispute, sees what each source says, clicks an amount, the source opens with the passage highlighted; warnings when sources disagree, a date has passed or the amount is not quantified; the analyst decides." loading="lazy">
+            <figcaption style="font-family:var(--mono2);font-size:11px;color:var(--mute);margin-top:8px;line-height:1.5">Workflow 2, Read and check: three warnings branch off the same path (sources disagree, date passed, amount not quantified), and none of them blocks the decision.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="o06" style="display:flex;flex-wrap:wrap;gap:var(--gutter);padding:28px 0 40px;border-top:1px solid var(--rule)">
+        <div style="flex:0 0 140px">
+          <span style="font-family:var(--disp);font-weight:700;font-size:64px;line-height:.9;color:var(--dt)">06</span>
+          <span style="display:block;margin-top:8px;font-family:var(--mono2);font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--mute);max-width:14ch">Eight states that never lie</span>
+        </div>
+        <div style="flex:1 1 340px;min-width:0;display:flex;flex-direction:column;gap:14px">
+          <p style="margin:0;color:var(--ink2);max-width:58ch">The tag next to the title says how far Opio got, never what it concluded. I added Not computed and Partial to the brief's four states, so "None" only appears after a complete read and lists what was read.</p>
+          <figure style="margin:0">
+            <img src="assets/opio-state-diagram.webp" alt="State diagram of the lead: Not computed, In progress, then None, Partial or Up to date; new litigation documents, a new ledger version or a passed hearing date send it to Out of date, then Updating, then back to Up to date with Since your last visit; reading failures go to Error with the last complete list kept." loading="lazy">
+            <figcaption style="font-family:var(--mono2);font-size:11px;color:var(--mute);margin-top:8px;line-height:1.5">The state diagram from Figma: what moves the lead from one state to the next. A new ledger version or a passed hearing date counts as a change, not only a new legal document.</figcaption>
+          </figure>
+          <figure style="margin:0">
+            <img src="assets/opio-state-table.webp" alt="State sheet table: for each of the eight lead states, what Home shows, what the list page shows and what the summary shows." loading="lazy">
+            <figcaption style="font-family:var(--mono2);font-size:11px;color:var(--mute);margin-top:8px;line-height:1.5">The state sheet: for each state, what Home, the list and the summary say. The same eight states apply to EBITDA adjustments.</figcaption>
+          </figure>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:18px var(--gutter)">
+            <figure style="margin:0">
+              <img src="assets/opio-state-notcomputed.webp" alt="Not computed state: nothing read yet, with empty groups and no claim that there is no dispute." loading="lazy">
+              <figcaption style="font-family:var(--mono2);font-size:11px;color:var(--mute);margin-top:8px;line-height:1.5">Not computed: no list, and never "none".</figcaption>
+            </figure>
+            <figure style="margin:0">
+              <img src="assets/opio-state-partial.webp" alt="Partial state: an amber banner saying 3 documents could not be read, naming them, above the list." loading="lazy">
+              <figcaption style="font-family:var(--mono2);font-size:11px;color:var(--mute);margin-top:8px;line-height:1.5">Partial: 724 of 727 read, and which three were not.</figcaption>
+            </figure>
+            <figure style="margin:0">
+              <img src="assets/opio-state-none.webp" alt="None state: no dispute found after reading all 727 documents, with the folders that were read listed below." loading="lazy">
+              <figcaption style="font-family:var(--mono2);font-size:11px;color:var(--mute);margin-top:8px;line-height:1.5">None, earned: all 727 documents read, and what they were.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section id="o07" style="display:flex;flex-wrap:wrap;gap:var(--gutter);padding:28px 0 40px;border-top:1px solid var(--rule)">
+        <div style="flex:0 0 140px">
+          <span style="font-family:var(--disp);font-weight:700;font-size:64px;line-height:.9;color:var(--dt)">07</span>
+          <span style="display:block;margin-top:8px;font-family:var(--mono2);font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--mute);max-width:14ch">When new documents arrive</span>
+        </div>
+        <div style="flex:1 1 340px;min-width:0;display:flex;flex-direction:column;gap:14px">
+          <p style="margin:0;color:var(--ink2);max-width:58ch">When a new document arrives, Opio rereads on its own and says what changed. A rejected dispute with new evidence comes back as <b style="font-weight:500;color:var(--ink)">Reopened</b>, with when it was rejected and what is new.</p>
+          <figure style="margin:0">
+            <img src="assets/opio-reopened.webp" alt="A rejected supplier price dispute back in To review with a Reopened tag, its history showing found in the first read and rejected by you." loading="lazy">
+            <figcaption style="font-family:var(--mono2);font-size:11px;color:var(--mute);margin-top:8px;line-height:1.5">A rejected dispute with new evidence comes back to To review as Reopened, with its history.</figcaption>
+          </figure>
+          <figure style="margin:0">
+            <img src="assets/opio-flow-be-told.webp" alt="Workflow, Be told: a new document is added to the data room; if it is about litigation, results are marked out of date, Opio rereads in the background while the old list stays usable, then tags changes as New, New evidence or Reopened and the analyst reviews them." loading="lazy">
+            <figcaption style="font-family:var(--mono2);font-size:11px;color:var(--mute);margin-top:8px;line-height:1.5">Workflow 5, Be told: a new document, or a new version of the ledger, marks the result out of date; Opio rereads while the list stays usable, then tags what changed.</figcaption>
+          </figure>
+          <p style="margin:0;color:var(--ink2);max-width:58ch">I asked how often a seller's summary file exists before building on it: about half the deals. So the comparison with it became an optional view, disabled when there is no file.</p>
+          <figure style="margin:0">
+            <img src="assets/opio-seller-list.webp" alt="Comparison with the seller's list: disputes grouped by amounts differ, not declared, after the list date and same figures, with the seller's list, documents and books in columns." loading="lazy">
+            <figcaption style="font-family:var(--mono2);font-size:11px;color:var(--mute);margin-top:8px;line-height:1.5">Seller's list vs documents vs books. The gap column uses ≠, ∅ and ↗, not colour.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="o08" style="display:flex;flex-wrap:wrap;gap:var(--gutter);padding:28px 0 40px;border-top:1px solid var(--rule)">
+        <div style="flex:0 0 140px">
+          <span style="font-family:var(--disp);font-weight:700;font-size:64px;line-height:.9;color:var(--dt)">08</span>
+          <span style="display:block;margin-top:8px;font-family:var(--mono2);font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--mute);max-width:14ch">One framework for the next leads</span>
+        </div>
+        <div style="flex:1 1 340px;min-width:0;display:flex;flex-direction:column;gap:14px">
+          <p style="margin:0;color:var(--ink2);max-width:58ch">Litigation is only the first lead; EBITDA adjustments and others follow, with the same gestures and states. I asked the team which gestures EBITDA uses. The PM answered with seven gestures both leads share and one object, the "analysis line". I made his steps the framework and mapped each to a screen.</p>
+          <div style="overflow-x:auto;max-width:100%">
+            <table style="border-collapse:collapse;width:100%;min-width:520px;font-family:var(--mono2);font-size:12px;line-height:1.5">
+              <thead><tr style="border-bottom:1px solid var(--ink);text-align:left;color:var(--mute)"><th style="padding:8px 10px 8px 0;font-weight:500">Shared gesture</th><th style="padding:8px 10px;font-weight:500">Where it lives</th><th style="padding:8px 0 8px 10px;font-weight:500;color:var(--dt)">✦ What Opio adds</th></tr></thead>
+              <tbody style="color:var(--ink2)">
+                <tr style="border-bottom:1px solid var(--ruleSoft)"><td style="padding:8px 10px 8px 0">1. Documents analysed in the data room</td><td style="padding:8px 10px">Lead states: In progress, Partial, Error</td><td style="padding:8px 0 8px 10px">Progress bar in the sidebar</td></tr>
+                <tr style="border-bottom:1px solid var(--ruleSoft)"><td style="padding:8px 10px 8px 0">2. Launch the analysis</td><td style="padding:8px 10px">Starts when documents are classified</td><td style="padding:8px 0 8px 10px">No launch needed</td></tr>
+                <tr style="border-bottom:1px solid var(--ruleSoft)"><td style="padding:8px 10px 8px 0">3. Read Opio's proposal</td><td style="padding:8px 10px">The lead lists, the chat digest</td><td style="padding:8px 0 8px 10px">"Since your last visit"</td></tr>
+                <tr style="border-bottom:1px solid var(--ruleSoft)"><td style="padding:8px 10px 8px 0">4. Open the source, highlighted</td><td style="padding:8px 10px">Details panel, numbered footnotes</td><td style="padding:8px 0 8px 10px">≠ when sources disagree</td></tr>
+                <tr style="border-bottom:1px solid var(--ruleSoft)"><td style="padding:8px 10px 8px 0">5. Accept, correct or reject a line</td><td style="padding:8px 10px">Accept, Edit, Reject, with Undo</td><td style="padding:8px 0 8px 10px">Suggested next gesture</td></tr>
+                <tr style="border-bottom:1px solid var(--ruleSoft)"><td style="padding:8px 10px 8px 0">6. Validate the task</td><td style="padding:8px 10px">Publish the first time, then Update</td><td style="padding:8px 0 8px 10px">Warns, never blocks, if lines are still to review</td></tr>
+                <tr style="border-bottom:1px solid var(--ruleSoft)"><td style="padding:8px 10px 8px 0">7. Export to the Excel databook</td><td style="padding:8px 10px">Databook: Net-debt tab, EBITDA tab, .xlsx</td><td style="padding:8px 0 8px 10px">Each line lands once</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <figure style="margin:0">
+            <img src="assets/opio-deck-analysis-line.webp" alt="Review slide: one analysis line, two destinations in the Databook. A table compares a litigation line and an EBITDA line field by field: subject, category, signed amount per year, sources, status and where it lands." loading="lazy">
+            <figcaption style="font-family:var(--mono2);font-size:11px;color:var(--mute);margin-top:8px;line-height:1.5">The shared object: the same fields for a dispute and an EBITDA adjustment. Only the content and the destination change.</figcaption>
+          </figure>
+          <p style="margin:0;color:var(--ink2);max-width:58ch">To prove it, I built EBITDA adjustments on the same skeleton. A line lands in one Databook tab only, so nothing is counted twice.</p>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px var(--gutter)">
+            <figure style="margin:0">
+              <img src="assets/opio-ebitda.webp" alt="EBITDA adjustments lead built on the same skeleton: since your last visit banner, KPIs, a To review list of non-recurring items with tags and signed amounts." loading="lazy">
+              <figcaption style="font-family:var(--mono2);font-size:11px;color:var(--mute);margin-top:8px;line-height:1.5">EBITDA adjustments, same gestures and states.</figcaption>
+            </figure>
+            <figure style="margin:0">
+              <img src="assets/opio-databook.webp" alt="Databook, read-only: a Net debt tab with accepted lines, years as columns and signed amounts, and a Download .xlsx button." loading="lazy">
+              <figcaption style="font-family:var(--mono2);font-size:11px;color:var(--mute);margin-top:8px;line-height:1.5">The Databook: Net-debt and EBITDA tabs, years as columns, Download .xlsx.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+<section id="o09" style="display:flex;flex-wrap:wrap;gap:var(--gutter);padding:28px 0 40px;border-top:1px solid var(--rule)">
+        <div style="flex:0 0 140px">
+          <span style="font-family:var(--disp);font-weight:700;font-size:64px;line-height:.9;color:var(--dt)">09</span>
+          <span style="display:block;margin-top:8px;font-family:var(--mono2);font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--mute);max-width:14ch">What I got wrong, and what I'd do differently</span>
+        </div>
+        <div style="flex:1 1 340px;min-width:0;display:flex;flex-direction:column;gap:14px">
+          <p style="margin:0;color:var(--ink2);max-width:58ch"><b style="font-weight:500;color:var(--ink)">Screens before the reframe.</b> I went deep on the register first and treated proactivity as a side topic. Next time I check the brief's deliverables against the work at the start.</p>
+          <p style="margin:0;color:var(--ink2);max-width:58ch"><b style="font-weight:500;color:var(--ink)">Removing "Confirm".</b> An early version put every finding straight into the register. That is Opio concluding, so findings went back to To review.</p>
+          <p style="margin:0;color:var(--ink2);max-width:58ch"><b style="font-weight:500;color:var(--ink)">Screens too charged.</b> Rows had grown meta lines, extra columns and several tags. I cut them to name, one tag, one line and amount. Most iterations removed something.</p>
+          <p style="margin:0;border-left:2px solid var(--dt);background:var(--dtPale);color:var(--dtInk);padding:12px 14px;font-family:var(--mono2);font-size:12px;line-height:1.6;max-width:58ch">It never shipped, so there are no usage numbers. It left a model built on the team's own words, Figma, a coded prototype (built with Claude Code) and a deck kept in sync, and honest limits: no EBITDA bridge yet, ranking across leads still open.</p>
+        </div>
+      </section>
+
+      <section id="o10" style="display:flex;flex-wrap:wrap;gap:var(--gutter);padding:28px 0 40px;border-top:1px solid var(--rule)">
+        <div style="flex:0 0 140px">
+          <span style="font-family:var(--disp);font-weight:700;font-size:64px;line-height:.9;color:var(--dt)">10</span>
+          <span style="display:block;margin-top:8px;font-family:var(--mono2);font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--mute);max-width:14ch">Metrics to measure</span>
+        </div>
+        <div style="flex:1 1 340px;min-width:0;display:flex;flex-direction:column;gap:14px">
+          <p style="margin:0;border-left:2px solid var(--dt);background:var(--dtPale);color:var(--dtInk);padding:12px 14px;font-family:var(--mono2);font-size:12px;line-height:1.6;max-width:58ch">Proposed, not measured: no metrics were collected for this project. These are the criteria I would use to judge whether the experience works.</p>
+          <dl style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px var(--gutter);margin:0">
+            <div style="border-top:1px solid var(--ruleSoft);padding-top:10px"><dt style="font-weight:500;color:var(--ink);margin:0 0 4px">Missed disputes</dt><dd style="margin:0;color:var(--ink2);font-size:14px;line-height:1.5">Product quality: disputes the analyst found that Opio did not. Trust in the lead depends on this being near zero.</dd></div>
+            <div style="border-top:1px solid var(--ruleSoft);padding-top:10px"><dt style="font-weight:500;color:var(--ink);margin:0 0 4px">Time to a published Databook tab</dt><dd style="margin:0;color:var(--ink2);font-size:14px;line-height:1.5">User efficiency: time from documents landing in the data room to a reviewed, published list.</dd></div>
+            <div style="border-top:1px solid var(--ruleSoft);padding-top:10px"><dt style="font-weight:500;color:var(--ink);margin:0 0 4px">Lead adoption</dt><dd style="margin:0;color:var(--ink2);font-size:14px;line-height:1.5">Business: share of deals where analysts review and publish Opio's findings instead of searching by hand.</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <a href="#/jarvis" style="display:flex;flex-wrap:wrap;align-items:center;gap:16px var(--gutter);padding:30px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--ink);text-decoration:none;color:var(--ink)" class="hov-pale">
+        <span style="flex:0 0 140px;font-family:var(--disp);font-weight:700;font-size:64px;line-height:.9;color:var(--dt)">→</span>
+        <span style="flex:1 1 340px;min-width:0;display:flex;flex-direction:column;gap:6px">
+          <span style="font-family:var(--mono2);font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--mute)">Next entry</span>
+          <span style="font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:clamp(28px,3.4vw,46px);line-height:1;color:var(--ink)">JARVIS²</span>
+        </span>
+      </a>
+    </main>
+  </div>
+</section>
+
 <section class="page" id="p-jarvis" data-screen-label="JARVIS dossier" style="--dt:#855A00;--dtPale:#D3E7D9;--dtInk:#123322">
   <header style="display:flex;flex-wrap:wrap;gap:14px var(--gutter);align-items:baseline;justify-content:space-between;padding:22px var(--edge);border-bottom:1px solid var(--ink)">
     <div style="flex:1 1 260px;font-family:var(--mono2);font-size:12px"><span style="font-weight:500;color:var(--ink)">Irina Zubareva</span><span style="color:var(--mute)">&nbsp;— Senior Product Designer</span></div>
@@ -791,6 +1121,7 @@ WHERE THE
           <li><a href="#j04" style="display:grid;grid-template-columns:28px 1fr;gap:8px;padding:6px 0;border-bottom:1px solid var(--ruleSoft);color:var(--mute)"><b style="font-weight:500;color:var(--dt)">04</b>Autonomy that only a human can raise</a></li>
           <li><a href="#j05" style="display:grid;grid-template-columns:28px 1fr;gap:8px;padding:6px 0;border-bottom:1px solid var(--ruleSoft);color:var(--mute)"><b style="font-weight:500;color:var(--dt)">05</b>When a step fails</a></li>
           <li><a href="#j06" style="display:grid;grid-template-columns:28px 1fr;gap:8px;padding:6px 0;border-bottom:1px solid var(--ruleSoft);color:var(--mute)"><b style="font-weight:500;color:var(--dt)">06</b>What I'd do differently</a></li>
+          <li><a href="#j07" style="display:grid;grid-template-columns:28px 1fr;gap:8px;padding:6px 0;border-bottom:1px solid var(--ruleSoft);color:var(--mute)"><b style="font-weight:500;color:var(--dt)">07</b>Metrics to measure</a></li>
         </ol>
       </div>
       </div></details>
@@ -903,6 +1234,21 @@ WHERE THE
         </div>
         <div style="flex:1 1 340px;min-width:0;display:flex;flex-direction:column;gap:14px">
           <p style="margin:0;border-left:2px solid var(--dt);background:var(--dtPale);color:var(--dtInk);padding:12px 14px;font-family:var(--mono2);font-size:12px;line-height:1.6;max-width:58ch">I designed screens before I understood which states actually matter. The confirmation card looks convincing because all three checks pass. The interesting state is two out of three: something did not match, and the accountant has to decide anyway. Next time I would start from the states where the system is unsure, not from the happy path.</p>
+        </div>
+      </section>
+
+      <section id="j07" style="display:flex;flex-wrap:wrap;gap:var(--gutter);padding:28px 0 40px;border-top:1px solid var(--rule)">
+        <div style="flex:0 0 140px">
+          <span style="font-family:var(--disp);font-weight:700;font-size:64px;line-height:.9;color:var(--dt)">07</span>
+          <span style="display:block;margin-top:8px;font-family:var(--mono2);font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--mute);max-width:14ch">Metrics to measure</span>
+        </div>
+        <div style="flex:1 1 340px;min-width:0;display:flex;flex-direction:column;gap:14px">
+          <p style="margin:0;border-left:2px solid var(--dt);background:var(--dtPale);color:var(--dtInk);padding:12px 14px;font-family:var(--mono2);font-size:12px;line-height:1.6;max-width:58ch">Proposed, not measured: no metrics were collected for this project. These are the KPIs that would show whether the interface solves the operator's problems.</p>
+          <dl style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px var(--gutter);margin:0">
+            <div style="border-top:1px solid var(--ruleSoft);padding-top:10px"><dt style="font-weight:500;color:var(--ink);margin:0 0 4px">Reduction in manual work</dt><dd style="margin:0;color:var(--ink2);font-size:14px;line-height:1.5">Business: hours of repetitive ERP work handed over to the agent per operator.</dd></div>
+            <div style="border-top:1px solid var(--ruleSoft);padding-top:10px"><dt style="font-weight:500;color:var(--ink);margin:0 0 4px">Output accuracy</dt><dd style="margin:0;color:var(--ink2);font-size:14px;line-height:1.5">Product quality: share of agent results that need no correction by a human.</dd></div>
+            <div style="border-top:1px solid var(--ruleSoft);padding-top:10px"><dt style="font-weight:500;color:var(--ink);margin:0 0 4px">Repeat usage</dt><dd style="margin:0;color:var(--ink2);font-size:14px;line-height:1.5">Business: share of operators who keep running tasks week after week, the sign the agent is trusted.</dd></div>
+          </dl>
         </div>
       </section>
 
@@ -1994,11 +2340,11 @@ WHERE THE
         </div>
       </section>
 
-      <a href="#/jarvis" style="display:flex;flex-wrap:wrap;align-items:center;gap:16px var(--gutter);padding:30px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--ink);text-decoration:none;color:var(--ink)" class="hov-pale">
+      <a href="#/opio" style="display:flex;flex-wrap:wrap;align-items:center;gap:16px var(--gutter);padding:30px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--ink);text-decoration:none;color:var(--ink)" class="hov-pale">
         <span style="flex:0 0 140px;font-family:var(--disp);font-weight:700;font-size:64px;line-height:.9;color:var(--dt)">→</span>
         <span style="flex:1 1 340px;min-width:0;display:flex;flex-direction:column;gap:6px">
           <span style="font-family:var(--mono2);font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--mute)">Next entry</span>
-          <span style="font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:clamp(28px,3.4vw,46px);line-height:1;color:var(--ink)">JARVIS²</span>
+          <span style="font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:clamp(28px,3.4vw,46px);line-height:1;color:var(--ink)">Opio</span>
         </span>
       </a>
     </main>
@@ -2708,9 +3054,9 @@ DESIGNER SINCE.<span style="color: var(--accent); font-size: clamp(44px, 7.4vw, 
 
 <script>
 (function(){
-  var slugToId = {'':'home','home':'home','works':'works','fieldnote':'fieldnote','jarvis':'jarvis','adeo':'adeo','suez':'suez','ubitik':'ubitik','allpokemon':'allpokemon','asapp':'asapp','contact':'contact','about':'about','calorieflow':'calorieflow','openfeedback':'openfeedback'};
+  var slugToId = {'':'home','home':'home','works':'works','fieldnote':'fieldnote','jarvis':'jarvis','opio':'opio','adeo':'adeo','suez':'suez','ubitik':'ubitik','allpokemon':'allpokemon','asapp':'asapp','contact':'contact','about':'about','calorieflow':'calorieflow','openfeedback':'openfeedback'};
   var titles = {
-    home:'Zubareva Archive', fieldnote:'Fieldnote Synthesis — Zubareva Archive', works:'Work — Zubareva Archive', jarvis:'JARVIS\u00b2 — Zubareva Archive',
+    home:'Zubareva Archive', fieldnote:'Fieldnote Synthesis — Zubareva Archive', works:'Work — Zubareva Archive', jarvis:'JARVIS\u00b2 — Zubareva Archive', opio:'Opio — Zubareva Archive',
     adeo:'ADEO — Zubareva Archive', suez:'SUEZ — Zubareva Archive', ubitik:'My Project Companion — Zubareva Archive',
     allpokemon:'AllPokemon — Zubareva Archive', asapp:'ASAPP — Zubareva Archive', contact:'Contact — Zubareva Archive',
     about:'About — Zubareva Archive', calorieflow:'CalorieFlow — Zubareva Archive', openfeedback:'Open Feedback — Zubareva Archive'
@@ -2771,6 +3117,19 @@ DESIGNER SINCE.<span style="color: var(--accent); font-size: clamp(44px, 7.4vw, 
   });
 
   // ---- folder cabinet: rebuild each work grid as stacked folder tabs + an open folder ----
+  // the card's Live/Prototype link moves to the top row of the folder, so drop it (and its separator) from the meta line
+  function metaWithoutLink(meta){
+    var c = meta.cloneNode(true), x = c.querySelector('.card-ext');
+    if (!x) x = c.querySelector('i');
+    if (x) x.remove();
+    return c.innerHTML.replace(/(\s|&nbsp;)*·(\s|&nbsp;)*$/, '');
+  }
+  // top-right of a folder: the card's Live/Prototype link, or else its status (e.g. Shipped) as a plain label in the same blue
+  function cabTopRight(meta){
+    if (!meta) return '';
+    var x = meta.querySelector('.card-ext'); if (x) return x.outerHTML;
+    var st = meta.querySelector('i'); return st ? '<span class="cab-status">' + st.textContent.trim() + '</span>' : '';
+  }
   function buildCabinet(grid){
     var cards = Array.prototype.slice.call(grid.querySelectorAll(':scope > a.hov-border')).slice(0, 4);
     if (cards.length < 2) return;
@@ -2781,7 +3140,8 @@ DESIGNER SINCE.<span style="color: var(--accent); font-size: clamp(44px, 7.4vw, 
         kind: label ? label.textContent.replace(/^\s*\d+\s*\/\s*/, '').trim() : '',
         media: img,
         imgBg: img ? img.parentElement.style.background : '',
-        meta: meta ? meta.innerHTML : '', desc: desc ? desc.textContent.trim() : '',
+        meta: meta ? metaWithoutLink(meta) : '', ext: cabTopRight(meta),
+        desc: desc ? desc.textContent.trim() : '',
         no: ('00' + (i + 1)).slice(-3) };
     });
     var cab = document.createElement('div');
@@ -2809,7 +3169,7 @@ DESIGNER SINCE.<span style="color: var(--accent); font-size: clamp(44px, 7.4vw, 
       tabs.querySelectorAll('.cab-f').forEach(function(x){ x.setAttribute('aria-selected', x === btn ? 'true' : 'false'); x.tabIndex = x === btn ? 0 : -1; });
       body.innerHTML =
         '<a class="cab-img" href="' + it.href + '" style="background:' + it.imgBg + '"></a>' +
-        '<div class="cab-info"><div class="cab-no"><span>' + it.no + ' / ' + it.kind + '</span><span>' + order.length + ' files</span></div>' +
+        '<div class="cab-info"><div class="cab-no"><span>' + it.no + ' / ' + it.kind + '</span>' + (it.ext ? '<span>' + it.ext + '</span>' : '') + '</div>' +
         '<h3>' + it.title + '</h3><div class="cab-meta">' + it.meta + '</div><p class="cab-desc">' + it.desc + '</p>' +
         '<a class="cab-open" href="' + it.href + '">Open folder <span>→</span></a></div>';
       if (it.media) { var m = it.media.cloneNode(true); m.removeAttribute('style'); body.querySelector('.cab-img').appendChild(m); if (m.play) { m.muted = true; m.play().catch(function(){}); } }
